@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+
+# AviData - arquivos locais e particulares
+.avidata_secret_key
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+01-12-26/
+Copia_Seguranca*/

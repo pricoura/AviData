@@ -44,10 +44,11 @@ AviData/
 ├── db/
 │   ├── schema.sql            # Criação das tabelas para uma instalação nova
 │   └── seed.sql              # Dados fictícios de demonstração
-└── docs/                    # Evidências e documentação (quando adicionadas)
+└── docs/                    # Evidências e documentação do MVP
+    ├── modelagem.md
+    ├── prints.pdf
     ├── testes.md
-    ├── validacao.md
-    └── prints/
+    └── validacao.md
 ```
 
 O arquivo `avidata.db`, os ambientes virtuais e a chave `.avidata_secret_key` **não são distribuídos no repositório público**.
